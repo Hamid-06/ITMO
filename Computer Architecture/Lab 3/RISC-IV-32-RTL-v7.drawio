@@ -916,9 +916,6 @@
             <mxGeometry x="1416.25" y="1405.3" width="168.75" height="178.35" as="geometry" />
           </mxCell>
         </UserObject>
-        <mxCell id="K_e338" value="Tag   /   Index" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="K_fields" connectable="0">
-          <mxGeometry x="0.0" y="93.09" width="168.75" height="23.49" as="geometry" />
-        </mxCell>
         <UserObject id="K_lines" label="L1" tooltip="16 direct-mapped lines (64 B of data), each with V, tag[26], data[32]. Reset invalidates all V. Read miss replaces indexed line; write-through, no-write-allocate. The byte mask BEc selects updated lanes.">
           <mxCell style="rounded=0;arcSize=0;strokeColor=#161C21;fillColor=#EEF1F3;strokeWidth=2.25;align=center;verticalAlign=middle;html=0;whiteSpace=nowrap;fontFamily=Arial;fontStyle=1;fontSize=24;fontColor=#161C21;spacing=0;spacingTop=-30;collapsible=0;" vertex="1" parent="1">
             <mxGeometry x="1817.5" y="1480.99" width="232.5" height="278.4" as="geometry" />
@@ -935,7 +932,7 @@
             <mxGeometry x="2170.0" y="1398.34" width="199.5" height="156.6" as="geometry" />
           </mxCell>
         </UserObject>
-        <mxCell id="K_e341" value="V = 1 и Tag = P[31:6]" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="K_compare" connectable="0">
+        <mxCell id="K_e341" value="V = 1 ∧ Tag = P[31:6]" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="K_compare" connectable="0">
           <mxGeometry x="0.0" y="82.215" width="199.5" height="23.49" as="geometry" />
         </mxCell>
         <UserObject id="K_pack" label="Store Align" tooltip="For byte, WD already lane-positioned by Store and BE selects one lane. For word, shift WD by 8*i in 64 bits and 0x0F by i in 8 bits, then take half Part as Wram and BEm.">
@@ -1028,9 +1025,9 @@
           </mxCell>
         </UserObject>
         <UserObject id="K_e354" label="" signal="Part">
-          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1559A3;strokeWidth=2.0;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;dashed=1;dashPattern=5 3;entryX=0.00000000;entryY=0.73684211;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="K_align">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1559A3;strokeWidth=2.0;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;dashed=1;dashPattern=5 3;entryX=0.56250000;entryY=0.00000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="K_align">
             <mxGeometry relative="1" as="geometry">
-              <mxPoint x="977.5" y="1527.1" as="sourcePoint" />
+              <mxPoint x="1150" y="1367.3" as="sourcePoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
@@ -1366,9 +1363,9 @@
           </mxCell>
         </UserObject>
         <UserObject id="K_e409" label="" signal="L1 Control">
-          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1559A3;strokeWidth=2.0;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;dashed=1;dashPattern=5 3;exitX=0.04516129;exitY=1.00000000;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" edge="1" source="K_cfsm">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1559A3;strokeWidth=2.0;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;dashed=1;dashPattern=5 3;exitX=0.38709677;exitY=1.00000000;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" edge="1" source="K_cfsm">
             <mxGeometry relative="1" as="geometry">
-              <mxPoint x="2368.0" y="2171.77" as="targetPoint" />
+              <mxPoint x="2447.5" y="2166" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </UserObject>
@@ -1379,7 +1376,7 @@
           <mxGeometry x="1042.375" y="1345.705" width="35.25" height="20.01" as="geometry" />
         </mxCell>
         <mxCell id="K_e413" value="Part" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
-          <mxGeometry x="940.0" y="1517.095" width="33.75" height="20.01" as="geometry" />
+          <mxGeometry x="1133.125" y="1344.29" width="33.75" height="20.01" as="geometry" />
         </mxCell>
         <mxCell id="K_e414" value="Split" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
           <mxGeometry x="1057.375" y="1613.665" width="35.25" height="20.01" as="geometry" />
@@ -1511,7 +1508,7 @@
           <mxGeometry x="2786.125" y="2166.115" width="33.75" height="20.01" as="geometry" />
         </mxCell>
         <mxCell id="K_e461" value="ReqRAM, WrRAM, WEc, SaveLo" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
-          <mxGeometry x="2254.375" y="2175.685" width="227.25" height="20.01" as="geometry" />
+          <mxGeometry x="2333.875" y="2169.5" width="227.25" height="20.01" as="geometry" />
         </mxCell>
         <UserObject id="e141" label="" signal="Addr [32]">
           <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=1.00000000;exitY=0.56172840;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.00000000;entryY=0.34210526;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="REQ" target="K_align">
@@ -1857,6 +1854,480 @@
         </mxCell>
         <mxCell id="e222" value="AckMem" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
           <mxGeometry x="1207.0" y="2176.5" width="86" height="23" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="CU" id="control">
+    <mxGraphModel dx="1550" dy="960" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2750" pageHeight="1790" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q_F" value="F" style="ellipse;fillColor=#FFFFFF;strokeColor=#161C21;strokeWidth=2.4;align=center;verticalAlign=middle;html=0;whiteSpace=nowrap;fontFamily=Arial;fontStyle=1;fontSize=34;fontColor=#161C21;spacing=0;spacingBottom=31;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="212" y="332" width="196" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="e236" value="Выборка" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="q_F" connectable="0">
+          <mxGeometry x="0" y="108.0" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="q_X" value="X" style="ellipse;fillColor=#FFFFFF;strokeColor=#161C21;strokeWidth=2.4;align=center;verticalAlign=middle;html=0;whiteSpace=nowrap;fontFamily=Arial;fontStyle=1;fontSize=34;fontColor=#161C21;spacing=0;spacingBottom=31;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="832" y="332" width="196" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="e237" value="Исполнение" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="q_X" connectable="0">
+          <mxGeometry x="0" y="108.0" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="q_M" value="M" style="ellipse;fillColor=#FFFFFF;strokeColor=#161C21;strokeWidth=2.4;align=center;verticalAlign=middle;html=0;whiteSpace=nowrap;fontFamily=Arial;fontStyle=1;fontSize=34;fontColor=#161C21;spacing=0;spacingBottom=31;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="332" width="196" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="e238" value="Память" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="q_M" connectable="0">
+          <mxGeometry x="0" y="108.0" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="q_W" value="W" style="ellipse;fillColor=#FFFFFF;strokeColor=#161C21;strokeWidth=2.4;align=center;verticalAlign=middle;html=0;whiteSpace=nowrap;fontFamily=Arial;fontStyle=1;fontSize=34;fontColor=#161C21;spacing=0;spacingBottom=31;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="832" y="737" width="196" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="e239" value="Запись в RF" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="q_W" connectable="0">
+          <mxGeometry x="0" y="108.0" width="196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="q_H" value="H" style="ellipse;fillColor=#FFFFFF;strokeColor=#161C21;strokeWidth=2.4;align=center;verticalAlign=middle;html=0;whiteSpace=nowrap;fontFamily=Arial;fontStyle=1;fontSize=34;fontColor=#161C21;spacing=0;spacingBottom=31;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="832" y="45" width="196" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="e240" value="Останов" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="q_H" connectable="0">
+          <mxGeometry x="0" y="108.0" width="196" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e241" label="" signal="Reset">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;entryX=0.00000000;entryY=0.50000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="q_F">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="62" y="430" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e242" value="Reset" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="91.0" y="390.0" width="74" height="30" as="geometry" />
+        </mxCell>
+        <UserObject id="e243" label="" signal="Ready">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=1.00000000;exitY=0.50000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_F" target="q_X">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="e244" value="Ready = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="559.5" y="378.0" width="117" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e245" value="D ← decode(RD)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="525.5" y="446.0" width="185" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e246" value="DWrite = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="562.5" y="484.0" width="111" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e247" label="" signal="wait_F">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.10000000;exitY=0.20000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.20000000;entryY=0.10000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_F" target="q_F">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="164" y="371.2" />
+                <mxPoint x="164" y="289" />
+                <mxPoint x="251.2" y="289" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e248" value="Ready = 0" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="117.5" y="249.0" width="117" height="30" as="geometry" />
+        </mxCell>
+        <UserObject id="e249" label="" signal="halt">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.50000000;exitY=0.00000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.50000000;entryY=1.00000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_X" target="q_H">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="e250" value="halt" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="940.0" y="272.0" width="52" height="30" as="geometry" />
+        </mxCell>
+        <UserObject id="e251" label="" signal="hold">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.90000000;exitY=0.20000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.90000000;entryY=0.80000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_H" target="q_H">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1147" y="84.2" />
+                <mxPoint x="1147" y="201.8" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e252" value="Reset = 0" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1164.5" y="104.0" width="111" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e253" value="Halted = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1161.5" y="150.0" width="117" height="30" as="geometry" />
+        </mxCell>
+        <UserObject id="e254" label="" signal="branch_or_jump">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.10000000;exitY=0.20000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.50000000;entryY=0.00000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_X" target="q_F">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="773" y="371.2" />
+                <mxPoint x="773" y="149" />
+                <mxPoint x="310" y="149" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e255" value="j, jal, branch ∧ Taken" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="432.0" y="48.0" width="222" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e256" value="PC ← PC + k" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="469.0" y="86.0" width="148" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e257" value="branch ∧ ¬Taken   →   PC ← PC + 4" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="371.5" y="171.0" width="343" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="e258" value="jal   →   R[rd] ← PC + 4" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="430.0" y="209.0" width="226" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e259" label="" signal="load_or_store">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=1.00000000;exitY=0.50000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.00000000;entryY=0.50000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_X" target="q_M">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="e260" value="lw, lb, sw, sb" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1170.5" y="378.0" width="139" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e261" value="Y ← A + imm" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1168.0" y="446.0" width="144" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e262" value="BSel = 1, YWrite = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1141.5" y="484.0" width="197" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e263" label="" signal="wait_M">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.80000000;exitY=0.10000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.90000000;entryY=0.20000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_M" target="q_M">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1608.8" y="289" />
+                <mxPoint x="1696" y="289" />
+                <mxPoint x="1696" y="371.2" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e264" value="Ready = 0" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1586.5" y="249.0" width="117" height="30" as="geometry" />
+        </mxCell>
+        <UserObject id="e265" label="" signal="alu_jalr">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.50000000;exitY=1.00000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.50000000;entryY=0.00000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_X" target="q_W">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="e266" value="ALU, MDU, mv, lui" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="657.0" y="576.0" width="196" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e267" value="Y ← ALU(A, B′)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="671.5" y="612.0" width="167" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e268" value="YWrite = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="700.0" y="649.0" width="110" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="e269" value="jalr" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1041.0" y="576.0" width="46" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e270" value="Y ← A + imm" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="992.0" y="612.0" width="144" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e271" value="YWrite = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1009.0" y="649.0" width="110" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e272" label="" signal="load">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.50000000;exitY=1.00000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.00000000;entryY=0.50000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_M" target="q_W">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1550" y="835" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e273" value="(lw, lb) ∧ Ready" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1204.0" y="750.0" width="172" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e274" value="MDR ← Load(RD, Y[1:0])" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1157.5" y="793.0" width="265" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e275" value="MDRWrite = 1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1219.0" y="857.0" width="142" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e276" label="" signal="wb">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.00000000;exitY=0.50000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.50000000;entryY=1.00000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_W" target="q_F">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="310" y="835" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e277" value="R[rd] ← WB  (rd ≠ zero)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="432.5" y="739.0" width="247" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e278" value="PC ← PC + 4   (кроме jalr)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="416.5" y="781.0" width="279" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e279" value="jalr   →   WB = PC + 4,  PC ← Y" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="405.0" y="857.0" width="302" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="e280" value="lw, lb   →   WB = MDR" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="448.5" y="895.0" width="215" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="e281" value="ALU, MDU, mv, lui   →   WB = Y" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="405.5" y="933.0" width="301" height="28" as="geometry" />
+        </mxCell>
+        <UserObject id="e282" label="" signal="store">
+          <mxCell style="edgeStyle=none;noEdgeStyle=1;html=0;rounded=0;arcSize=0;orthogonalLoop=1;jettySize=auto;strokeColor=#242C32;strokeWidth=2.7;endArrow=block;endFill=1;endSize=5;startArrow=none;jumpStyle=gap;jumpSize=11;exitX=0.90000000;exitY=0.80000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.10000000;entryY=0.80000000;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" source="q_M" target="q_F">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1756" y="488.8" />
+                <mxPoint x="1756" y="1072" />
+                <mxPoint x="104" y="1072" />
+                <mxPoint x="104" y="488.8" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="e283" value="(sw, sb) ∧ Ready" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="837.5" y="979.0" width="185" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e284" value="M[Y] ← Store(B, Y[1:0]),   PC ← PC + 4" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="728.0" y="1028.0" width="404" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e285" value="Reset   →   F из любого состояния,   PC ← Entry,   Req = 0,   запись в RF и память запрещена" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="467.0" y="1108.5" width="926" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e286" value="Такт" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=24;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="52.0" width="205" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e287" value="Сигналы CU" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=24;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="52.0" width="630" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e288" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#161C21;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="99" width="850" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="e289" value="F" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="128.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e290" value="Req = 1,  AddrSel = 0,  WE = 0,  Size = 4" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="112.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e291" value="DWrite = Ready" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="143.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e292" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="186" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e293" value="X   ALU / MDU" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="214.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e294" value="YWrite = 1,  ALUOp = операция из OP" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="198.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e295" value="BSel = 1 для imm и lui,  иначе 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="229.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e296" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="272" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e297" value="X   адрес, jalr" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="300.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e298" value="BSel = 1,  ALUOp = ADD,  YWrite = 1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="284.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e299" value="Адрес нужен для lw, lb, sw и sb" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="315.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e300" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="358" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e301" value="X   branch" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="386.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e302" value="BrCond = условие из OP,  PCWrite = 1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="370.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e303" value="PCSel = 1 при Taken,  иначе 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="401.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e304" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="444" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e305" value="X   j, jal" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="472.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e306" value="PCWrite = 1,  PCSel = 1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="456.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e307" value="Только jal   →   RegWrite = 1,  WBSel = 2" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="487.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e308" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="530" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e309" value="M   lw, lb" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="558.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e310" value="Req = 1,  AddrSel = 1,  WE = 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="542.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e311" value="MDRWrite = Ready" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="573.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e312" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="616" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e313" value="M   sw, sb" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="644.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e314" value="Req = 1,  AddrSel = 1,  WE = 1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="628.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e315" value="PCWrite = Ready,  PCSel = 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="659.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e316" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="702" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e317" value="W   ALU / load" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="730.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e318" value="RegWrite = 1,  PCWrite = 1,  PCSel = 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="714.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e319" value="WBSel = 1 для lw и lb,  иначе 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="745.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e320" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="788" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e321" value="W   jalr" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="816.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e322" value="RegWrite = 1,  WBSel = 2" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="800.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e323" value="PCWrite = 1,  PCSel = 2" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="831.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e324" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#B6BFC5;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="874" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e325" value="H" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="902.5" width="196" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e326" value="Halted = 1,  Req = 0" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="886.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e327" value="Регистры и память сохраняют значения" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="2050" y="917.5" width="635" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e328" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#161C21;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1840" y="960" width="850" height="1.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e329" value="Неуказанные разрешения записи, Req, WE и Halted равны 0." style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="981.5" width="840" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e330" value="В M размер Size равен 1 байту для lb и sb, 4 байтам для lw и sw." style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="1021.5" width="840" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e331" value="Для mv ALU передаёт A, для lui — B′. Запись в zero игнорируется." style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="1061.5" width="840" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e332" value="MDU комбинационный. Период CLK учитывает задержку делителя." style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1850" y="1101.5" width="840" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="e333" value="" style="rounded=0;arcSize=0;strokeColor=none;strokeWidth=0;fillColor=#161C21;html=0;whiteSpace=wrap;shadow=0;glass=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="1173" width="2626" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="e334" value="Передача по CLK" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=24;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="66" y="1200.0" width="315" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e335" value="До Ready процессор удерживает Req, адрес, размер и данные записи. На фронте при Req = Ready = 1 завершается ровно один запрос." style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="375" y="1201.0" width="2310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e336" value="После sw или sb новое состояние F выбирает PC. Ready вычисляется заново для текущего обращения. Сохранённого Ack нет." style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="375" y="1243.0" width="2310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ref-divider" vertex="1" parent="1" style="rounded=0;strokeColor=none;fillColor=#161C21;strokeWidth=0;html=0;" value="" connectable="0">
+          <mxGeometry as="geometry" x="64" y="1327" width="2626" height="2" />
+        </mxCell>
+        <mxCell id="ref-head-0" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" value="L1 FSM / LOOK — WAIT" connectable="0">
+          <mxGeometry as="geometry" x="64" y="1351" width="852" height="33" />
+        </mxCell>
+        <mxCell id="ref-0-0" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Reset → LOOK, Part = 0, V = 0 для всех строк." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1410" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-1" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="При Reset: ReqRAM = WEc = SaveLo = AckMem = 0." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1453" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-2" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="LOOK без CSmem → ожидание, Done = 0." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1496" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-3" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="CSmem и чтение с Hit → Done = 1, остаёмся в LOOK." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1539" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-4" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="CSmem и запись или промах чтения → WAIT." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1582" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-5" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="WAIT → ReqRAM = 1, WrRAM = WE, Done = ReadyRAM." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1625" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-6" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="При Done возвращаемся в LOOK. До Done держим запрос." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1668" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-0-7" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="MMIO обходит кэш, для портов CSmem = 0." connectable="0">
+          <mxGeometry as="geometry" x="64" y="1711" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-head-1" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" value="L1 / Замещение и запись" connectable="0">
+          <mxGeometry as="geometry" x="968" y="1351" width="852" height="33" />
+        </mxCell>
+        <mxCell id="ref-1-0" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Hit = V ∧ (Tag = P[31:6]); Index = P[5:2]." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1410" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-1" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="WEc = WAIT ∧ ReadyRAM ∧ (¬WE ∨ Hit)." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1453" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-2" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="При промахе чтения заменяем строку по индексу." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1496" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-3" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="V ← 1, Tag ← P[31:6], Data ← RAMData." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1539" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-4" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Write-through: любая запись идёт в RAM." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1582" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-5" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="При Hit изменяем байты L1 по BEm; при miss — нет." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1625" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-6" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="FILL_MUX: WE = 0 → RAMData, BEc = 1111." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1668" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-1-7" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="WE = 1 → Wram, BEc = BEm (no-write-allocate)." connectable="0">
+          <mxGeometry as="geometry" x="968" y="1711" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-head-2" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#161C21;fontStyle=1;resizable=1;rotatable=0;connectable=0;" value="L1 / Слово через границу" connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1351" width="852" height="33" />
+        </mxCell>
+        <mxCell id="ref-2-0" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="i = Addr[1:0]; Split = (Size = 4) ∧ (i ≠ 0)." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1410" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-1" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="P = (Addr &amp; ~3) + 4 × Part." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1453" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-2" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Для байта Wram = WD, BEm = BE. Для слова:" connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1496" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-3" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Part берёт половины WD &lt;&lt; (8 × i) [64] и 0x0F &lt;&lt; i [8]." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1539" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-4" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Done ∧ Split ∧ Part = 0 → Part ← 1, AckMem = 0." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1582" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-5" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="При этом SaveLo = ¬WE; при чтении Lo ← Q." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1625" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-6" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#1559A3;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Иначе при Done → AckMem = 1, Part ← 0." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1668" width="852" height="29" />
+        </mxCell>
+        <mxCell id="ref-2-7" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#161C21;fontStyle=0;resizable=1;rotatable=0;connectable=0;" value="Qmem = Q при Part = 0, иначе low32((Q ‖ Lo) &gt;&gt; (8 × i))." connectable="0">
+          <mxGeometry as="geometry" x="1872" y="1711" width="852" height="29" />
         </mxCell>
       </root>
     </mxGraphModel>
